@@ -1,7 +1,3 @@
-Absolutely! Based on your notebook, ML workflow, and Streamlit app, here’s a **detailed and professional README.md** for your `Telecom_churn_prediction` project. It explains the project end-to-end, covering dataset, preprocessing, model training, evaluation, deployment, and usage.
-
----
-
 # Telecom Churn Prediction
 
 A professional **Machine Learning project** to predict customer churn in the telecom industry. This project includes **data preprocessing, feature selection, training multiple ML models, model evaluation**, and a **Streamlit-based web app** for interactive churn prediction.
