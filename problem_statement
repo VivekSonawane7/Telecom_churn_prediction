@@ -1,0 +1,22 @@
+## Problem Statement
+
+Telecom companies face a **high cost due to customer churn**, which is when existing customers stop using their services. Retaining an existing customer is **5-7 times cheaper** than acquiring a new one. Therefore, identifying customers who are likely to churn is critical for business growth and profitability.
+
+**Objective:**
+Develop a **predictive machine learning model** to identify customers at high risk of churn based on their account, service usage, and demographic information. The model should:
+
+1. Accurately predict the probability of churn for each customer.
+2. Identify key factors contributing to churn.
+3. Provide actionable insights to design targeted retention strategies.
+
+**Key Challenges:**
+
+* Handling **categorical and numerical features** such as contract type, tenure, and services used.
+* Managing **imbalanced data**, as non-churning customers often outnumber churners.
+* Selecting the **most important features** for prediction to optimize model performance.
+* Deploying the model in an **interactive, user-friendly interface** for business users.
+
+**Expected Outcome:**
+
+* A machine learning pipeline capable of predicting churn with high accuracy and ROC-AUC score.
+* A Streamlit-based dashboard that allows business users to input customer details and get **real-time churn risk assessment**.
